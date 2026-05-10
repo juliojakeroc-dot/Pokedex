@@ -1,0 +1,11 @@
+# Carpetas de compilación
+build/
+dist/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
